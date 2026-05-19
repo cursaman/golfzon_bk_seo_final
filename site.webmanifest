@@ -1,0 +1,11 @@
+{
+  "name": "골프존파크 거제 비케이스크린",
+  "short_name": "비케이스크린",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#09a84f",
+  "icons": [
+    {"src":"images/정리1.png","sizes":"192x192","type":"image/png"}
+  ]
+}

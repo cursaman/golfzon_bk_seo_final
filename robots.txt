@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cursaman.mycafe24.com/golfzon_bk_final/sitemap.xml
